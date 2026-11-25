@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Nov 18, 2026 at 08:03 AM
+-- Generation Time: Nov 25, 2026 at 08:03 AM
 -- Server version: 8.4.3
 -- PHP Version: 8.3.33
 
@@ -40,13 +40,13 @@ CREATE TABLE `produit` (
 --
 
 INSERT INTO `produit` (`id`, `libelle`, `prix`, `image`, `date_ajout`) VALUES
-(1, 'Clavier mécanique', 50, 'clavier.jpg', '2026-11-18'),
-(2, 'Souris sans fil', 25, 'souris.jpg', '2026-11-18'),
-(3, 'Écran 24 pouces', 139, 'ecran.jpg', '2026-11-18'),
-(4, 'Casque audio', 60, 'casque.jpg', '2026-11-18'),
-(5, 'Webcam HD', 35, 'webcam.jpg', '2026-11-18'),
-(6, 'Disque dur externe 1 To', 64, 'disque.jpg', '2026-11-18'),
-(7, 'Clé USB 64 Go', 13, 'cle-usb.jpg', '2026-11-18');
+(8, 'Produit 1', 25, 'https://picsum.photos/400/300?random=1', '2026-11-25'),
+(9, 'Produit 2', 41, 'https://picsum.photos/400/300?random=2', '2026-11-25'),
+(10, 'Produit 3', 16, 'https://picsum.photos/400/300?random=3', '2026-11-25'),
+(11, 'Produit 4', 99, 'https://picsum.photos/400/300?random=4', '2026-11-25'),
+(12, 'Produit 5', 61, 'https://picsum.photos/400/300?random=5', '2026-11-25'),
+(13, 'Produit 6', 32, 'https://picsum.photos/400/300?random=6', '2026-11-25'),
+(14, 'Produit 7', 120, 'https://picsum.photos/400/300?random=7', '2026-11-25');
 
 --
 -- Indexes for dumped tables
@@ -66,7 +66,7 @@ ALTER TABLE `produit`
 -- AUTO_INCREMENT for table `produit`
 --
 ALTER TABLE `produit`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

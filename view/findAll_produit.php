@@ -1,40 +1,42 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../bootstrap.css">
-</head>
-
-<body>
-    <table class="table">
-        <tr class="table-active">
+<?php
+ob_start();
+?>
+<div class="text-end">
+    <a href="../controller/add.php" class="mt-3 btn btn-primary ">ajouter un nouveau produit</a>
+</div>
+<table id="example" class="table  table-striped table-responsive">
+    <thead>
+        <tr>
             <th>Identifiant</th>
             <th>Libellé</th>
-            <th>Prix</th>
-            <th>Date d'ajout</th>
+            <th>Prix (DT)</th>
+            <th>date ajout</th>
+            <th>image</th>
+            <th colspan="3">Action</th>
+           
         </tr>
+    </thead>
+    <tbody>
         <?php
-        foreach (($LesProduits ?? []) as $produit) {
+        foreach (($LesProduits ?? []) as  $Produit) {
         ?>
             <tr>
-                <td><?= $produit[0] ?></td>
-                <td><?= $produit[1] ?></td>
-                <td><?= $produit[2] ?></td>
-                <td><?= $produit[4] ?></td>
+                <td><?= $Produit[0] ?></td>
+                <td><?= $Produit[1] ?></td>
+                <td><?= $Produit[2] ?></td>
+                <td><?= $Produit[4] ?></td>
+                <td><?= $Produit[3]?></td>
+                <td><a class="btn btn-primary" href="../controller/detail.php?id=<?= $Produit[0] ?>">voir détail..</a>.</td>
+                <td><a class="btn btn-primary" href="../controller/delete.php?id= <?=  $Produit[0] ?>">supprimer</a></td>
+                <td><a class="btn btn-primary" href="../controller/update.php?id=<?= $Produit[0] ?>;">Editer</a></td>
             </tr>
-
         <?php
         }
         ?>
-
-
-
-
-    </table>
-
-</body>
-
-</html>
+    </tbody>
+</table>
+<?php
+$contenu = ob_get_clean();
+$titre = "Liste des produits";
+include "layout.php";
+?>
