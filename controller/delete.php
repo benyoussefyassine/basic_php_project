@@ -9,7 +9,7 @@ if($res){
     exit;
 }
 
-include "../view/delete.php";
+
 
 
 

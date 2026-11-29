@@ -28,7 +28,7 @@ ob_start();
                 <td><?= $Produit[3]?></td>
                 <td><a class="btn btn-primary" href="../controller/detail.php?id=<?= $Produit[0] ?>">voir détail..</a>.</td>
                 <td><a class="btn btn-primary" href="../controller/delete.php?id= <?=  $Produit[0] ?>">supprimer</a></td>
-                <td><a class="btn btn-primary" href="../controller/update.php?id=<?= $Produit[0] ?>;">Editer</a></td>
+                <td><a class="btn btn-primary" href="../controller/update.php?id=<?= $Produit[0] ?>">Editer</a></td>
             </tr>
         <?php
         }

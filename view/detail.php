@@ -1,3 +1,4 @@
+<?php ob_start(); ?>
 <div class="row ">
     <div class="col-5">
         <img src="<?= $Produit[3] ?>" alt="image">

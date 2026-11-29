@@ -3,7 +3,7 @@
 require_once "../model/Crud_produit.php";
 $crud=new Crud_produit();
 $id=$_GET['id'];
-if ($_POST['ok']) {
+if (isset($_POST['ok'])) {
     $p=new produits();
     $lib=htmlspecialchars($_POST['libelle']);
     $prix=htmlspecialchars($_POST['prix']);
